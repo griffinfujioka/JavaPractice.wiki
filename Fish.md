@@ -1,4 +1,4 @@
-## How to use it
+## How to use fish
 * Navigate to www.gpf.red to see a skeleton grails app deployed on AWS Elastic Beanstalk. The MainController features a login dialog. The ability to create an account is not there yet, however I can create them and have validated that login works as expected. 
 
 ## Deployment 

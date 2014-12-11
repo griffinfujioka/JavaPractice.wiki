@@ -2,5 +2,6 @@
 * [Deploy a grails app to AWS EC2](http://www.inoneo.com/en/blog/5/amazon-aws/deploy-a-grails-application-on-aws-elastic-beanstalk)
 
 ## Authentication 
+* [Spring Security Core Plugin documentation ](http://grails.org/plugin/spring-security-core)
 * [Spring Security Core Plugin example](http://grails.asia/grails-spring-security-core-plugin-example-annotations/)
 * [Spring Security OAuth Plugin](http://grails.org/plugin/spring-security-oauth)

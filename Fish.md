@@ -1,3 +1,6 @@
+## How to use it
+* Navigate to www.gpf.red to see a skeleton grails app deployed on AWS Elastic Beanstalk. The MainController features a login dialog. The ability to create an account is not there yet, however I can create them and have validated that login works as expected. 
+
 ## Deployment 
 * [Deploy a grails app to AWS EC2](http://www.inoneo.com/en/blog/5/amazon-aws/deploy-a-grails-application-on-aws-elastic-beanstalk)
 * [Load a grails app to AWS Elastic Beanstalk](http://www.databaseapplications.com.au/elastic_beanstalk.jsp#.VIlZnWTF-1A)

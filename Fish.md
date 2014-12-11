@@ -5,3 +5,4 @@
 * [Spring Security Core Plugin documentation ](http://grails.org/plugin/spring-security-core)
 * [Spring Security Core Plugin example](http://grails.asia/grails-spring-security-core-plugin-example-annotations/)
 * [Spring Security OAuth Plugin](http://grails.org/plugin/spring-security-oauth)
+* [Facebook Authentication using Spring Security Core plugin](http://grails.org/plugin/spring-security-facebook)

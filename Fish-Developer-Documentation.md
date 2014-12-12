@@ -11,3 +11,6 @@
 
 ## UI
 * [Getting started with Bootstrap](http://getbootstrap.com/getting-started/)
+
+## Android 
+* [Facebook Login for Android](https://developers.facebook.com/docs/android/login-with-facebook/v2.2)

@@ -14,4 +14,5 @@
 * [How to get Facebook username in JavaScript](http://stackoverflow.com/questions/26905472/grails-how-to-get-username-in-javascript/26905865#26905865)
 
 ## Android 
-* [Facebook Login for Android](https://developers.facebook.com/docs/android/login-with-facebook/v2.2)
+* [Facebook Developer Documentation - Facebook Login for Android](https://developers.facebook.com/docs/android/login-with-facebook/v2.2)
+* [How to implement Facebook login for Android tutorial](http://programmerguru.com/android-tutorial/how-to-implement-facebook-login-in-android-applications/)

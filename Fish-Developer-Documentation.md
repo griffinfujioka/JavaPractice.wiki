@@ -10,7 +10,7 @@
 * [Facebook Authentication For Grails - Reference Documentation](http://splix.github.io/grails-spring-security-facebook/)
 
 ## Grails 
-[Web Services Reference Documentation ](http://grails.org/doc/latest/guide/webServices.html)
+* [Web Services Reference Documentation ](http://grails.org/doc/latest/guide/webServices.html)
 
 ## UI
 * [Getting started with Bootstrap](http://getbootstrap.com/getting-started/)

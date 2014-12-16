@@ -19,3 +19,10 @@
 ## Android 
 * [Facebook Developer Documentation - Facebook Login for Android](https://developers.facebook.com/docs/android/login-with-facebook/v2.2)
 * [How to implement Facebook login for Android tutorial](http://programmerguru.com/android-tutorial/how-to-implement-facebook-login-in-android-applications/)
+
+## Technologies Used
+* AWS Elastic Beanstalk, Route 53
+* Groovy on Grails 2.4.4 
+* Spring Security Core Plugin + Facebook extension 
+* Twitter Bootstrap 
+* Android 5.0.1

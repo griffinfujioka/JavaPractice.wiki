@@ -9,6 +9,9 @@
 * [Facebook Authentication using Spring Security Core plugin](http://grails.org/plugin/spring-security-facebook)
 * [Facebook Authentication For Grails - Reference Documentation](http://splix.github.io/grails-spring-security-facebook/)
 
+## Grails 
+[Web Services Reference Documentation ](http://grails.org/doc/latest/guide/webServices.html)
+
 ## UI
 * [Getting started with Bootstrap](http://getbootstrap.com/getting-started/)
 * [How to get Facebook username in JavaScript](http://stackoverflow.com/questions/26905472/grails-how-to-get-username-in-javascript/26905865#26905865)

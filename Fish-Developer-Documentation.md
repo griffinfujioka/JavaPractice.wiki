@@ -30,7 +30,7 @@
 
 ## Debugging notes: 
 ## Facebook debugging
-# Go to Facebook Developer portal 
-# Open the Settings for fish app 
-# Set Website URL to http://localhost:8080/fish 
-# Set the Website URL back to www.gpf.red for production use
+1. Go to Facebook Developer portal 
+2. Open the Settings for fish app 
+3. Set Website URL to http://localhost:8080/fish 
+4. Set the Website URL back to www.gpf.red for production use

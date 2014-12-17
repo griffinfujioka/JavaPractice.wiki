@@ -29,7 +29,7 @@
 * Android 5.0.1
 
 ## Debugging notes: 
-### Facebook debugging
+#### Facebook debugging
 1. Go to Facebook Developer portal 
 2. Open the Settings for fish app 
 3. Set Website URL to http://localhost:8080/fish 

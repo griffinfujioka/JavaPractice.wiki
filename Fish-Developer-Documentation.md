@@ -27,3 +27,10 @@
 * Spring Security Core Plugin + Facebook extension 
 * Twitter Bootstrap 
 * Android 5.0.1
+
+## Debugging notes: 
+## Facebook debugging
+# Go to Facebook Developer portal 
+# Open the Settings for fish app 
+# Set Website URL to http://localhost:8080/fish 
+# Set the Website URL back to www.gpf.red for production use

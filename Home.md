@@ -1,1 +1,2 @@
-Welcome to the JavaPractice wiki!
+Welcome to the JavaPractice repo! Contained within: 
+* 

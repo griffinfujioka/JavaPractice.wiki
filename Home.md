@@ -1,7 +1,7 @@
 Welcome to the JavaPractice repo! Contained within: 
-* A bunch of random interview questions 
+1. A bunch of random interview questions 
 ..* FindAnagrams
- StringToLong
-** Tree
-* **fish-android**: fish for Android
-* **fish**: fish grails app 
+..* StringToLong
+..* Tree
+2. **fish-android**: fish for Android
+3. **fish**: fish grails app 

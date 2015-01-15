@@ -9,6 +9,7 @@
 * [Facebook Authentication using Spring Security Core plugin](http://grails.org/plugin/spring-security-facebook)
 * [Facebook Authentication For Grails - Reference Documentation](http://splix.github.io/grails-spring-security-facebook/)
 * [Spring Security UI Plugin documentation ](http://grails-plugins.github.io/grails-spring-security-ui/)
+* [Implement OAuth-based social network logins in grails] (http://www.developer.com/security/implement-oauth-based-social-network-logins-in-grails.html)
 
 ## Grails 
 * [Web Services Reference Documentation ](http://grails.org/doc/latest/guide/webServices.html)

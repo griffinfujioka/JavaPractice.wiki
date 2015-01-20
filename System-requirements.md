@@ -1,5 +1,11 @@
 # API
-1. 
+1. Provide an endpoint for updating a user's profile of the format www.gpf.red/profile
+2. Provide an endpoint for reporting a user's profile of the format www.gpf.red/report/{id} 
+3. Provide an endpoint for messaging between users of the format www.gpf.red/user/matches/{id} 
+4. Provide an endpoint for updating a user's current location of the format www.gpf.red/ping
+5. Provide an endpoint for liking / passing on a user of the format www.gpf.red/{like|pass}/{id}
+6. The endpoint from requirement #5 should respond with a format { match : match_result } where match_result is true if they like you and false if they don't or have not yet. 
+
 
 # Android 
 1. Upon installing the app, the user should be provided with a "Login" screen. 

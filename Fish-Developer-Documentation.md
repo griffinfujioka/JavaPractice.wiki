@@ -1,5 +1,5 @@
 ## API 
-* [Dude detailed the Tinder API, very useful in designing our own API](https://gist.github.com/rtt/10403467)
+* [Github User loosely documented the Tinder API](https://gist.github.com/rtt/10403467)
 
 ## Deployment 
 * [Deploy a grails app to AWS EC2](http://www.inoneo.com/en/blog/5/amazon-aws/deploy-a-grails-application-on-aws-elastic-beanstalk)

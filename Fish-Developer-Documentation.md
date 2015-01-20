@@ -1,3 +1,6 @@
+## API 
+* [Dude detailed the Tinder API, very useful in designing our own API](https://gist.github.com/rtt/10403467)
+
 ## Deployment 
 * [Deploy a grails app to AWS EC2](http://www.inoneo.com/en/blog/5/amazon-aws/deploy-a-grails-application-on-aws-elastic-beanstalk)
 * [Load a grails app to AWS Elastic Beanstalk](http://www.databaseapplications.com.au/elastic_beanstalk.jsp#.VIlZnWTF-1A)
